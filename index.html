@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Landing Page Program Studi Sistem Informasi Universitas Nias Raya: visi, misi, keunggulan, prospek karier, galeri, dan kontak." />
+  <title>Program Studi Sistem Informasi | Universitas Nias Raya</title>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-root-margin="0px 0px -40%" tabindex="0">
+  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-dark">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#beranda">
+        Sistem Informasi<span class="brand-dot">.</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#keunggulan">Keunggulan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#karier">Karier</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary btn-sm" href="#kontak">Daftar Sekarang</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="beranda" class="hero">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <p class="text-uppercase small mb-2 text-white text-opacity-75">Universitas Nias Raya</p>
+          <h1 class="display-5 fw-bold lh-1 mb-3">
+            Wujudkan Masa Depan Digitalmu
+          </h1>
+          <p class="lead text-white text-opacity-75 mb-4">
+            Program Studi Sistem Informasi membekali kamu dengan kompetensi teknologi, analisis sistem, dan desain
+            solusi digital
+            melalui pembelajaran modern dan berbasis proyek.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-primary btn-lg" href="#kontak">
+              Daftar Sekarang
+              <i class="bi bi-arrow-right-short ms-1"></i>
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="#tentang">Pelajari Lebih Lanjut</a>
+          </div>
+          <div class="d-flex flex-wrap gap-3 mt-4 text-white text-opacity-75">
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-laptop fs-5"></i>
+              <span class="small">Tech-oriented</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-diagram-3 fs-5"></i>
+              <span class="small">Project-based</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-people fs-5"></i>
+              <span class="small">Dosen praktisi</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="p-4 p-md-5 bg-white text-dark rounded-4 shadow-lg reveal">
+            <h2 class="h5 fw-semibold mb-3">Info Singkat</h2>
+            <ul class="list-unstyled mb-4">
+              <li class="d-flex gap-2 mb-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Kurikulum relevan industri & berbasis proyek</span>
+              </li>
+              <li class="d-flex gap-2 mb-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Fasilitas lab komputer untuk praktik</span>
+              </li>
+              <li class="d-flex gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Prospek karier luas di bidang digital</span>
+              </li>
+            </ul>
+            <a class="btn btn-dark w-100" href="#kontak">Konsultasi Pendaftaran</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="tentang" class="section">
+      <div class="container">
+        <div class="row align-items-start g-5">
+          <!-- Left Column: Title & Intro -->
+          <div class="col-lg-4">
+            <div class="sticky-top" style="top: 100px; z-index: 10;">
+              <h2 class="section-title fw-bold mb-3">Tentang Prodi</h2>
+              <p class="text-secondary mb-4 lh-lg" style="text-align: left;">
+                Sistem informasi merupakan bidang ilmu yang menggabungkan ilmu komputer dengan bisnis dan manajemen.
+                Lulusan program studi Sistem Informasi adalah profesional yang siap menjadi entrepreneur dan mampu
+                bekerja pada <em>software house</em> aplikasi bisnis, perancangan sistem akuntansi, perancangan
+                manajemen sebagai <em>programmer</em>, dan sistem administrasi pada <em>business support system</em>
+                dengan konsentrasi <strong>Mobile Computing Programmer</strong>.
+              </p>
+              <!-- Quick Profile Card (Moved Here) -->
+              <div class="p-4 rounded-4 premium-glass-card reveal">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="mt-1">
+                    <i class="bi bi-info-circle-fill text-primary" style="font-size: 1.5rem;"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-2 text-white">Profil Singkat</h3>
+                    <p class="mb-3 text-secondary lh-base" style="font-size: 0.95rem;">
+                      Belajar analisis sistem, pengembangan aplikasi, basis data, UI/UX, dan tata kelola TI dalam satu
+                      jalur
+                      pembelajaran terarah.
+                    </p>
+                    <a class="btn btn-outline-primary btn-sm rounded-pill px-4" href="#keunggulan">
+                      Lihat Keunggulan
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Visi & Misi Stacked -->
+          <div class="col-lg-8">
+            <div class="d-flex flex-column gap-4">
+              <!-- Visi Card -->
+              <div class="p-4 p-md-5 premium-feature-card reveal rounded-4">
+                <div class="d-flex align-items-center gap-3 mb-4">
+                  <div class="icon-box-glow">
+                    <i class="bi bi-compass-fill text-primary fs-3"></i>
+                  </div>
+                  <h3 class="h4 fw-bold mb-0 text-white">Visi</h3>
+                </div>
+                <p class="mb-0 text-secondary fs-6 lh-lg" style="text-align: left;">
+                  Pada Tahun 2026, menjadi program studi yang unggul dalam bidang teknologi dan sistem informasi serta
+                  menghasilkan lulusan yang berjiwa entrepreneur dan mampu berkompetensi di era globalisasi dengan tetap
+                  menitik beratkan pada kearifan lokal.
+                </p>
+              </div>
+
+              <!-- Misi Card -->
+              <div class="p-4 p-md-5 premium-feature-card reveal rounded-4">
+                <div class="d-flex align-items-center gap-3 mb-4">
+                  <div class="icon-box-glow">
+                    <i class="bi bi-bullseye text-primary fs-3"></i>
+                  </div>
+                  <h3 class="h4 fw-bold mb-0 text-white">Misi</h3>
+                </div>
+                <ul class="list-unstyled mb-0 d-flex flex-column gap-4 text-secondary fs-6 lh-lg"
+                  style="text-align: left;">
+                  <li class="d-flex gap-3 align-items-start">
+                    <i class="bi bi-check-circle-fill text-primary mt-1"></i>
+                    <span>Menyelenggarakan pendidikan akademik dengan pemanfaatan teknologi informasi agar menghasilkan
+                      lulusan yang kompeten di bidang Sistem Informasi dan mampu mengaplikasikannya sesuai dengan
+                      kebutuhan pengguna (users), serta mampu menciptakan lapangan kerja sendiri secara tangguh dan
+                      mandiri.</span>
+                  </li>
+                  <li class="d-flex gap-3 align-items-start">
+                    <i class="bi bi-check-circle-fill text-primary mt-1"></i>
+                    <span>Melaksanakan kolaborasi dengan berbagai pihak, secara khusus perguruan tinggi dalam bidang
+                      pendidikan, penelitian dan pengabdian kepada masyarakat.</span>
+                  </li>
+                  <li class="d-flex gap-3 align-items-start">
+                    <i class="bi bi-check-circle-fill text-primary mt-1"></i>
+                    <span>Melaksanakan kerjasama dengan swasta dan instansi pemerintah untuk mengembangkan potensi
+                      mahasiswa dalam bidang teknologi sistem informasi.</span>
+                  </li>
+                  <li class="d-flex gap-3 align-items-start">
+                    <i class="bi bi-check-circle-fill text-primary mt-1"></i>
+                    <span>Melaksanakan program pengabdian kepada masyarakat khususnya bidang sistem informasi sebagai
+                      tanggung jawab sosial dengan melibatkan partisipasi aktif civitas akademik.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="keunggulan" class="section bg-light">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+          <div>
+            <h2 class="section-title fw-bold mb-1">Keunggulan (Why Us)</h2>
+            <p class="text-secondary mb-0">Alasan memilih Sistem Informasi Universitas Nias Raya.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="#kontak">Ambil Kesempatanmu</a>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 bg-white feature-card h-100 reveal">
+              <i class="bi bi-person-badge text-primary fs-3"></i>
+              <h3 class="h6 fw-semibold mt-2">Dosen Praktisi</h3>
+              <p class="text-secondary mb-0">Belajar dari pengalaman nyata dan studi kasus dunia kerja.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 bg-white feature-card h-100 reveal">
+              <i class="bi bi-kanban text-primary fs-3"></i>
+              <h3 class="h6 fw-semibold mt-2">Berbasis Proyek</h3>
+              <p class="text-secondary mb-0">Membangun portofolio melalui project yang relevan.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 bg-white feature-card h-100 reveal">
+              <i class="bi bi-pc-display text-primary fs-3"></i>
+              <h3 class="h6 fw-semibold mt-2">Lab Komputer</h3>
+              <p class="text-secondary mb-0">Fasilitas praktik untuk pemrograman dan eksperimen.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="p-4 bg-white feature-card h-100 reveal">
+              <i class="bi bi-shield-check text-primary fs-3"></i>
+              <h3 class="h6 fw-semibold mt-2">Skill Relevan</h3>
+              <p class="text-secondary mb-0">Fokus kompetensi yang dibutuhkan di era digital.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="karier" class="section">
+      <div class="container">
+        <div class="row align-items-center g-4 mb-3">
+          <div class="col-lg-6">
+            <h2 class="section-title fw-bold mb-2">Prospek Karier</h2>
+            <p class="text-secondary mb-0">
+              Lulusan Sistem Informasi memiliki peluang berkarier pada berbagai bidang pengembangan produk digital,
+              analisis,
+              hingga desain pengalaman pengguna.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="p-4 bg-light rounded-4 reveal">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-graph-up-arrow text-primary fs-4"></i>
+                <p class="mb-0">
+                  Bangun kemampuan yang dibutuhkan industri: <span class="fw-semibold">analisis</span>, <span
+                    class="fw-semibold">pengembangan</span>,
+                  <span class="fw-semibold">desain</span>, dan <span class="fw-semibold">manajemen TI</span>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4">
+            <div class="p-4 career-card h-100 reveal">
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h6 fw-semibold mb-0">Web Developer</h3>
+                <i class="bi bi-code-slash text-primary"></i>
+              </div>
+              <p class="text-secondary mb-0 mt-2">Membangun aplikasi web modern untuk berbagai kebutuhan.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-4 career-card h-100 reveal">
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h6 fw-semibold mb-0">System Analyst</h3>
+                <i class="bi bi-diagram-2 text-primary"></i>
+              </div>
+              <p class="text-secondary mb-0 mt-2">Menganalisis proses bisnis dan merancang solusi sistem.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-4 career-card h-100 reveal">
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h6 fw-semibold mb-0">UI/UX Designer</h3>
+                <i class="bi bi-brush text-primary"></i>
+              </div>
+              <p class="text-secondary mb-0 mt-2">Mendesain antarmuka dan pengalaman pengguna yang efektif.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-4 career-card h-100 reveal">
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h6 fw-semibold mb-0">Data &amp; BI Analyst</h3>
+                <i class="bi bi-database text-primary"></i>
+              </div>
+              <p class="text-secondary mb-0 mt-2">Mengolah data menjadi insight untuk pengambilan keputusan.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-4 career-card h-100 reveal">
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h6 fw-semibold mb-0">Mobile App Developer</h3>
+                <i class="bi bi-phone text-primary"></i>
+              </div>
+              <p class="text-secondary mb-0 mt-2">Mengembangkan aplikasi Android/iOS sesuai kebutuhan pengguna.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="p-4 career-card h-100 reveal">
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h6 fw-semibold mb-0">IT Project Coordinator</h3>
+                <i class="bi bi-clipboard2-check text-primary"></i>
+              </div>
+              <p class="text-secondary mb-0 mt-2">Mengelola timeline, scope, dan kolaborasi tim pengembangan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="section bg-light">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+          <div>
+            <h2 class="section-title fw-bold mb-1">Galeri Kegiatan</h2>
+            <p class="text-secondary mb-0">Suasana belajar, seminar, dan karya mahasiswa.</p>
+          </div>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-sm-6 col-lg-4">
+            <div class="gallery-card overflow-hidden bg-white reveal">
+              <div class="ratio ratio-4x3 bg-dark-subtle">
+                <img src="assets/galeri-1.jpg" class="w-100 h-100 object-fit-cover" alt="Kegiatan 1" />
+              </div>
+              <div class="p-3">
+                <h3 class="h6 fw-semibold mb-1">Praktikum &amp; Lab</h3>
+                <p class="small text-secondary mb-0">Pembelajaran praktik di lab komputer.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <div class="gallery-card overflow-hidden bg-white reveal">
+              <div class="ratio ratio-4x3 bg-dark-subtle">
+                <img src="assets/galeri-2.jpg" class="w-100 h-100 object-fit-cover" alt="Kegiatan 2" />
+              </div>
+              <div class="p-3">
+                <h3 class="h6 fw-semibold mb-1">Seminar &amp; Workshop</h3>
+                <p class="small text-secondary mb-0">Kegiatan pengayaan dan kolaborasi.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <div class="gallery-card overflow-hidden bg-white reveal">
+              <div class="ratio ratio-4x3 bg-dark-subtle">
+                <img src="assets/galeri-3.jpg" class="w-100 h-100 object-fit-cover" alt="Kegiatan 3" />
+              </div>
+              <div class="p-3">
+                <h3 class="h6 fw-semibold mb-1">Karya Mahasiswa</h3>
+                <p class="small text-secondary mb-0">Desain visual dan aplikasi yang dibuat mahasiswa.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
+      <div class="container">
+        <div class="row align-items-start g-4">
+          <div class="col-lg-6">
+            <h2 class="section-title fw-bold mb-2">Kontak</h2>
+            <p class="text-secondary mb-4">
+              Hubungi kami untuk informasi pendaftaran, kurikulum, dan kegiatan Program Studi Sistem Informasi.
+            </p>
+
+            <div class="p-4 bg-light rounded-4 reveal">
+              <div class="d-flex gap-3">
+                <div class="text-primary fs-4"><i class="bi bi-geo-alt"></i></div>
+                <div>
+                  <div class="fw-semibold">Alamat Kampus</div>
+                  <div class="text-secondary">
+                    Universitas Nias Raya, Nias, Sumatera Utara
+                  </div>
+                </div>
+              </div>
+              <hr class="my-3" />
+              <div class="d-flex gap-3">
+                <div class="text-primary fs-4"><i class="bi bi-whatsapp"></i></div>
+                <div>
+                  <div class="fw-semibold">WhatsApp</div>
+                  <a class="link-primary text-decoration-none" href="https://wa.me/6280000000000" target="_blank"
+                    rel="noopener">
+                    +62 800-0000-0000
+                  </a>
+                </div>
+              </div>
+              <hr class="my-3" />
+              <div class="d-flex gap-3">
+                <div class="text-primary fs-4"><i class="bi bi-envelope"></i></div>
+                <div>
+                  <div class="fw-semibold">Email</div>
+                  <a class="link-primary text-decoration-none" href="mailto:info@uniraya.ac.id">info@uniraya.ac.id</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="p-4 p-md-5 border rounded-4 shadow-sm reveal">
+              <h3 class="h5 fw-semibold mb-2">Tertarik Bergabung?</h3>
+              <p class="text-secondary mb-4">
+                Isi data singkat berikut agar tim kami dapat menghubungi kamu.
+              </p>
+              <form class="row g-3" onsubmit="return false;">
+                <div class="col-md-6">
+                  <label class="form-label" for="nama">Nama</label>
+                  <input class="form-control" id="nama" name="nama" placeholder="Nama lengkap" autocomplete="name" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="hp">No. HP/WA</label>
+                  <input class="form-control" id="hp" name="hp" placeholder="+62..." autocomplete="tel"
+                    inputmode="tel" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="asal">Asal Sekolah</label>
+                  <input class="form-control" id="asal" name="asal" placeholder="SMA/SMK..." />
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-primary w-100" type="submit">Kirim</button>
+                  <p class="small text-secondary mb-0 mt-2">
+                    Alternatif: klik tombol WhatsApp di sisi kiri untuk konsultasi cepat.
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="fw-semibold mb-2">Program Studi Sistem Informasi</div>
+          <div class="text-white-50">
+            Universitas Nias Raya
+          </div>
+          <div class="text-white-50 mt-2">
+            Alamat kampus, Nias, Sumatera Utara
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="fw-semibold mb-2">Kontak</div>
+          <div class="d-flex flex-column gap-1">
+            <a class="footer-link" href="https://wa.me/6280000000000" target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp me-1"></i> WhatsApp
+            </a>
+            <a class="footer-link" href="mailto:info@uniraya.ac.id">
+              <i class="bi bi-envelope me-1"></i> Email
+            </a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-4">
+          <div class="fw-semibold mb-2">Media Sosial</div>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-outline-light btn-sm" href="#" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a class="btn btn-outline-light btn-sm" href="#" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a class="btn btn-outline-light btn-sm" href="#" aria-label="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary my-4" />
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <div class="text-white-50 small">
+          &copy; <span id="year"></span> Program Studi Sistem Informasi, Universitas Nias Raya. All rights reserved.
+        </div>
+        <a class="footer-link small" href="#beranda">Kembali ke atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <script>
+    const yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+    const navMenu = document.getElementById("navMenu");
+    if (navMenu) {
+      navMenu.addEventListener("click", (e) => {
+        const target = e.target;
+        if (!(target instanceof Element)) return;
+        if (!target.matches("a.nav-link, a.btn")) return;
+        const isShown = navMenu.classList.contains("show");
+        if (!isShown) return;
+        const collapse = bootstrap.Collapse.getOrCreateInstance(navMenu);
+        collapse.hide();
+      });
+    }
+
+    const revealEls = document.querySelectorAll(".reveal");
+    if (revealEls.length) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              io.unobserve(entry.target);
+            }
+          }
+        },
+        { threshold: 0.12 }
+      );
+      revealEls.forEach((el) => io.observe(el));
+    }
+  </script>
+</body>
+
+</html>

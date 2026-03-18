@@ -1,0 +1,551 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   Universitas Nias Raya - Sistem Informasi Landing Page
+   Premium Modern Stylesheet
+   ========================================================================== */
+
+/* --- 1. CSS Variables & Theming --- */
+:root {
+  /* Colors */
+  --uniraya-maroon: #800000;
+  /* Deep corporate blue (Primary) */
+  --uniraya-gold: #FABC02;
+  /* Vibrant gold/yellow (Secondary) */
+  --uniraya-maroon-light: #B30000;
+  --uniraya-gold-light: #FFD54F;
+  --uniraya-dark: #111827;
+  --uniraya-dark-light: #1F2937;
+  --text-primary: #F3F4F6;
+  --text-secondary: #9CA3AF;
+  --bg-light: #111827;
+  --bg-gradient: linear-gradient(135deg, var(--uniraya-maroon) 0%, var(--uniraya-dark) 100%);
+  --maroon-gradient: linear-gradient(135deg, #B30000 0%, #800000 100%);
+  --gold-gradient: linear-gradient(135deg, #FFD54F 0%, #FABC02 100%);
+
+  /* Typography */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Geometry & Shadows */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --shadow-subtle: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-hover: 0 20px 25px -5px rgba(128, 0, 0, 0.1), 0 8px 10px -6px rgba(128, 0, 0, 0.1);
+  --shadow-glow: 0 0 20px rgba(250, 188, 2, 0.4);
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --- 2. Global Resets & Body --- */
+body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background-color: #030712;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand,
+.display-5 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* --- 3. Typography Enhancements --- */
+.section-title {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--uniraya-maroon);
+  font-size: 2.25rem;
+  font-weight: 800;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -0.5rem;
+  height: 4px;
+  width: 60px;
+  background: var(--uniraya-gold);
+  border-radius: 2px;
+  transition: width var(--transition-normal);
+}
+
+.section:hover .section-title::after {
+  width: 100px;
+}
+
+.lead {
+  font-size: 1.15rem;
+  font-weight: 400;
+}
+
+/* --- 4. Custom Components & Overrides --- */
+
+/* Buttons */
+.btn {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  border-radius: 50rem;
+  padding: 0.6rem 1.5rem;
+  transition: all var(--transition-normal);
+  letter-spacing: 0.02em;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn-primary {
+  background: var(--uniraya-gold);
+  border-color: var(--uniraya-gold);
+  color: var(--uniraya-dark);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--uniraya-gold-light);
+  border-color: var(--uniraya-gold-light);
+  color: var(--uniraya-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.btn-outline-primary {
+  color: var(--uniraya-maroon);
+  border-color: var(--uniraya-maroon);
+}
+
+.btn-outline-primary:hover {
+  background: var(--uniraya-maroon);
+  border-color: var(--uniraya-maroon);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(128, 0, 0, 0.2);
+}
+
+.btn-outline-light:hover {
+  color: var(--uniraya-maroon);
+  background-color: #030712;
+  transform: translateY(-2px);
+}
+
+.btn-dark {
+  background: var(--uniraya-dark);
+  border-color: var(--uniraya-dark);
+}
+
+.btn-dark:hover {
+  background: var(--uniraya-dark-light);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(17, 24, 39, 0.4);
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(128, 0, 0, 0.95) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  transition: all var(--transition-normal);
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  color: white !important;
+  display: flex;
+  align-items: center;
+}
+
+.brand-dot {
+  color: var(--uniraya-gold);
+  font-size: 2rem;
+  line-height: 0;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 500;
+  font-family: var(--font-heading);
+  position: relative;
+  transition: color var(--transition-fast);
+  margin: 0 0.5rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: white !important;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: var(--uniraya-gold);
+  transition: all var(--transition-normal);
+  transform: translateX(-50%);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Sections */
+.section {
+  padding: 6rem 0;
+}
+
+/* --- 5. Hero Section --- */
+.hero {
+  position: relative;
+  background: linear-gradient(135deg, rgba(128, 0, 0, 0.85) 0%, rgba(17, 24, 39, 0.95) 100%), url('assets/hero-tech.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-top: 5rem;
+}
+
+/* Abstract Tech Background Pattern */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(179, 0, 0, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(250, 188, 2, 0.1) 0%, transparent 30%);
+  animation: rotate 60s linear infinite;
+  z-index: 0;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  background: linear-gradient(to right, #FFFFFF, rgba(255, 255, 255, 0.8));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero .lead {
+  font-size: clamp(1.1rem, 2vw, 1.25rem);
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Info Box / Glassmorphism */
+.hero .bg-white {
+  background: rgba(17, 24, 39, 0.85) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transform: translateY(0);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.hero .bg-white:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* --- 6. Features & Cards --- */
+.feature-card,
+.career-card {
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all var(--transition-normal);
+  background: #1F2937;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.feature-card::before,
+.career-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--maroon-gradient);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition-normal);
+  z-index: -1;
+}
+
+.feature-card:hover,
+.career-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(128, 0, 0, 0.1);
+}
+
+.feature-card:hover::before,
+.career-card:hover::before {
+  transform: scaleX(1);
+}
+
+.feature-card i,
+.career-card i {
+  color: var(--uniraya-maroon) !important;
+  transition: transform var(--transition-normal);
+  display: inline-block;
+}
+
+.feature-card:hover i,
+.career-card:hover i {
+  transform: scale(1.1) rotate(5deg);
+  color: var(--uniraya-gold) !important;
+}
+
+.bg-light {
+  background-color: var(--bg-light) !important;
+}
+
+/* --- 7. Gallery Section --- */
+.gallery-card {
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all var(--transition-normal);
+}
+
+.gallery-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hover);
+}
+
+.gallery-card img {
+  transition: transform var(--transition-slow);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.05);
+}
+
+/* --- 8. Contact Section --- */
+.form-control {
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #374151;
+  transition: all var(--transition-fast);
+  background-color: #111827;
+  color: #F3F4F6 !important;
+}
+
+.form-control::placeholder {
+  color: #9CA3AF !important;
+  opacity: 1;
+}
+
+.form-control:focus {
+  background-color: #030712;
+  border-color: var(--uniraya-maroon);
+  box-shadow: 0 0 0 4px rgba(128, 0, 0, 0.1);
+}
+
+.form-label {
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+/* --- 9. Footer --- */
+footer {
+  background: var(--uniraya-dark) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--gold-gradient);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.footer-link:hover {
+  color: var(--uniraya-gold);
+  transform: translateX(5px);
+  display: inline-block;
+}
+
+/* --- 10. Reveal Animations --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delay staggered cards */
+.row>div:nth-child(2) .reveal {
+  transition-delay: 0.1s;
+}
+
+.row>div:nth-child(3) .reveal {
+  transition-delay: 0.2s;
+}
+
+.row>div:nth-child(4) .reveal {
+  transition-delay: 0.3s;
+}
+
+.row>div:nth-child(5) .reveal {
+  transition-delay: 0.4s;
+}
+
+.row>div:nth-child(6) .reveal {
+  transition-delay: 0.5s;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--uniraya-maroon-light);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--uniraya-maroon);
+}
+
+/* Bootstrap Overrides */
+.text-primary {
+  color: var(--uniraya-maroon) !important;
+}
+
+.bg-primary {
+  background-color: var(--uniraya-maroon) !important;
+}
+
+.text-success {
+  color: #10B981 !important;
+}
+
+/* Override Bootstrap Whites */
+.bg-white {
+  background-color: #1F2937 !important;
+}
+
+.text-white {
+  color: #F3F4F6 !important;
+}
+.text-dark { color: #F3F4F6 !important; }
+
+/* Additional Dark Mode Overrides */
+.text-secondary { color: #9CA3AF !important; }
+.bg-light { background-color: #111827 !important; }
+
+/* --- 11. Premium Visi Misi Cards --- */
+.premium-feature-card {
+  background: linear-gradient(145deg, #111827, #030712);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.premium-feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: radial-gradient(800px circle at top left, rgba(128, 0, 0, 0.1), transparent);
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.premium-feature-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(128, 0, 0, 0.3);
+  box-shadow: 0 20px 40px rgba(128, 0, 0, 0.15);
+}
+
+.premium-feature-card:hover::before {
+  opacity: 1;
+}
+
+.icon-box-glow {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: rgba(128, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(128, 0, 0, 0.2);
+  box-shadow: inset 0 0 20px rgba(128, 0, 0, 0.05);
+}
+
+.premium-glass-card {
+  background: rgba(31, 41, 55, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.premium-glass-card:hover {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(31, 41, 55, 0.6);
+}
